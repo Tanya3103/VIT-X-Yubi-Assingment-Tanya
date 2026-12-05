@@ -1,8 +1,8 @@
 **Submission Header:** Problem 5 – Autonomous Portfolio Management System  
 **Candidate Name:** Tanya Bharti  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11555  
-**GitHub Repository Link:** [Add GitHub Repository URL]  
-**Target Commit Hash:** [Run `git rev-parse HEAD` after final push]  
+**GitHub Repository Link:** https://github.com/Tanya3103/VIT-X-Yubi-Assingment-Tanya  
+**Target Commit Hash:** 7685696d38fd25aad818940262e342f8500249f6  
 
 ---
 
